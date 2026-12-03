@@ -1,0 +1,8 @@
+# Her satır bir liste URL'si. # ile başlayan satırlar yok sayılır.
+https://www.trendyol.com/sr?tag=kirmizi_kampanya_urunu%2Cturuncu_kampanya_urunu&sst=BEST_SELLER
+https://www.trendyol.com/cok-satanlar?type=bestSeller&webGenderId=1
+https://www.trendyol.com/sr?tag=fs_3_12_2026_21_24%2Cfs_3_12_2026_0_24
+https://www.trendyol.com/butik/liste/1/kadin
+https://www.trendyol.com/butik/liste/2/erkek
+https://www.trendyol.com/butik/liste/3/anne-cocuk
+https://www.trendyol.com/butik/liste/12/ev-yasam

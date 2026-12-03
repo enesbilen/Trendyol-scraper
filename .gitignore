@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+output/
+debug/
+debug.html
+links.txt
+.idea/
+.DS_Store
+package-lock.json
+*.tmp
